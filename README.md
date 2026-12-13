@@ -1,6 +1,7 @@
 # Lab 4 - Face detection with ROS 2 image topics
 
 Shahd Taha Awad Mohammed
+Mariam Mohamed Beshr (9542)
 
 For this lab I made a ROS 2 package with two nodes. One publishes frames from a video (or the
 webcam), the other finds faces in those frames with OpenCV and publishes the result.
@@ -26,18 +27,19 @@ I also made a custom message for the bounding boxes.
 Needs ROS 2 (I used Jazzy, Humble should work too) plus `python3-opencv` and `python3-numpy`.
 
 ```bash
-cd ~/ros2_ws/src
-git clone <repo-url> lab4_face_detection
-cd ~/ros2_ws
-colcon build --packages-select lab4_face_detection
+git clone https://github.com/shahd-taha/Lab4.git
+cd Lab4
+colcon build
 source install/setup.bash
 ```
 
 ## Run
 
 With a video file:
+### Important note &rarr; change user-name in the path 
 ```bash
-ros2 launch lab4_face_detection face_detection.launch.py video_path:=/path/to/face.mp4
+ros2 launch lab4_face_detection face_detection.launch.py video_path:=//home/user-name/Lab4/docs/Video/face.mp4
+
 ```
 
 With the webcam (just leave out video_path):
