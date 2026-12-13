@@ -4,6 +4,8 @@ Shahd Taha Awad Mohammed
 
 Mariam Mohamed Beshr (9542)
 
+Nour Tamer Mohamed Safeieldine (9286)
+
 For this lab I made a ROS 2 package with two nodes. One publishes frames from a video (or the
 webcam), the other finds faces in those frames with OpenCV and publishes the result.
 I also made a custom message for the bounding boxes.
